@@ -1,0 +1,134 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 30px;
+  font-family: Arial, sans-serif;
+  color: #2e496b;
+  background: #e9e1e1;
+}
+
+button,
+input,
+select {
+  padding: 10px;
+  font: inherit;
+}
+
+button {
+  border: 0;
+  border-radius: 6px;
+  color: white;
+  background: #2563eb;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+.app {
+  max-width: 750px;
+  margin: 0 auto;
+}
+
+.student-form,
+.student-section,
+.summary {
+  margin: 20px 0;
+  padding: 20px;
+  border-radius: 10px;
+  background: rgba(81, 6, 72, 0.342);
+}
+
+.student-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.student-form h2 {
+  margin-top: 0;
+}
+
+.summary {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.filters {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.filters input {
+  flex: 1;
+}
+
+.student-list {
+  display: grid;
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+
+.student-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 15px;
+  border: 1px solid #c6cb60;
+  border-radius: 8px;
+}
+
+.student-card p {
+  margin: 6px 0;
+}
+
+.course-label {
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 20px;
+  color: #1e40af;
+  background: #02152d;
+  font-size: 14px;
+}
+
+.button-row {
+  display: flex;
+  gap: 8px;
+}
+
+.secondary {
+  color: #2775e4;
+  background: #8ec76a;
+}
+
+.danger {
+  background: #710444;
+}
+
+.error {
+  color: #522d82;
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 15px;
+  }
+
+  .summary,
+  .student-card {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .filters {
+    flex-direction: column;
+  }
+}
